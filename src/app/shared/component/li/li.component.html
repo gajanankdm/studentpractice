@@ -1,0 +1,175 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of langs" class="list-group-item">
+                    I want to master{{l}}
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l1 of items" class="list-group-item">
+                    {{l1}}
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of hobbies; let i=index" class="list-group-item">
+                    {{i+1}}. {{l}}
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of languages" class="list-group-item">
+                    <strong>{{l}}</strong>
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of fruits" class="list-group-item">
+                    I eat Apple{{l}}
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of frameworks" class="list-group-item">
+                    I will study {{l.name}},url= {{l.url}}
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of tasks" class="list-group-item">
+                    I will study {{l}}
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of movies" class="list-group-item">
+                    "{{l.title}} - Rating: {{l.rating}}"
+
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of employees" class="list-group-item">
+                    "{{l.name}}({{l.role}})"
+
+
+                </li>
+            </ul>
+        </div>
+
+
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of colors" class="list-group-item">
+                    <strong>{{l}}</strong>
+
+
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of employees2;let i=index " class="list-group-item">
+
+                    Sr No:{{i+1}} Name:{{l.name}} Department:{{l.dept}} Email:{{l.email}}
+
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of products;let i=index " class="list-group-item">
+
+                    Product= {{l.title}} | {{l.price}}
+
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of books;let i=index " class="list-group-item">
+
+                    Sr No:{{i+1}} Title:{{l.title}} Author:{{l.author}} genre:{{l.genre}}
+
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of earnings;let i=index " class="list-group-item">
+
+                    Sr No:{{i+1}} month:{{l.month}} , amout:{{l.amount}} and Highlight rows with {{l.amount}} > 13000
+
+
+                </li>
+            </ul>
+        </div>
+
+
+
+
+
+
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of tasks2;let i=index " class="list-group-item">
+
+                    color: {{l.status}} and titles:{{l.title}}
+
+
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of courses;let i=index " class="list-group-item">
+
+                   Sr No:{{i+1}} Course Name:{{l.name}} Duration:{{l.name}}
+
+
+                </li>
+            </ul>
+        </div>
+
+       <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of contacts;let i=index " class="list-group-item">
+
+                   Show: {{l.name}} | {{l.phone}}
+
+
+                </li>
+            </ul>
+        </div>
+    <div class="col-md-4">
+            <ul class="list-group">
+                <li *ngFor="let l of marks;let i=index " class="list-group-item">
+
+             name:{{l.name}}|marks:{{l.marks}}
+
+
+                </li>
+            </ul>
+        </div>
+
+   
+
+    </div>
+</div>

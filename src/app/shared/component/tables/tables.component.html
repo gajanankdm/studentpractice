@@ -1,0 +1,1041 @@
+<h1 class="text-center">tables are here</h1>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>planetName</td>
+                    <td>distanceFromSunKm</td>
+                    <td>diameterKm</td>
+                    <td>hasRings</td>
+                    <th>numberOfMoons</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of planets; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.planetName}}</td>
+                        <td>{{t.distanceFromSunKm}}</td>
+                        <td>{{t.diameterKm}}</td>
+                        <td>{{t.hasRings}}</td>
+                        <td>{{t.numberOfMoons}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>mountainName</td>
+                    <td>heightMeters</td>
+                    <td>locationContinent</td>
+                    <td>firstAscentYear</td>
+                    <th>isVolcano</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of mountains; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.mountainName}}</td>
+                        <td>{{t.heightMeters}}</td>
+                        <td>{{t.locationContinent}}</td>
+                        <td>{{t.firstAscentYear}}</td>
+                        <td>{{t.isVolcano}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+
+
+             <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>uniName</td>
+                    <td>foundedYear</td>
+                    <td>countryLocated</td>
+                    <td>studentCount</td>
+                    <th>worldRanking</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of universities; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.uniName}}</td>
+                        <td>{{t.foundedYear}}</td>
+                        <td>{{t.countryLocated}}</td>
+                        <td>{{t.studentCount}}</td>
+                        <td>{{t.worldRanking}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+<table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>species</td>
+                    <td>averageWeightKg</td>
+                    <td>habitatType</td>
+                    <td>lifespanYears</td>
+                    <th>endangeredStatus</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of animals; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.species}}</td>
+                        <td>{{t.averageWeightKg}}</td>
+                        <td>{{t.habitatType}}</td>
+                        <td>{{t.lifespanYears}}</td>
+                        <td>{{t.endangeredStatus}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+
+            
+<table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>appName</td>
+                    <td>categoryType</td>
+                    <td>downloadsMillion</td>
+                    <td>developerCompany</td>
+                    <th>subscriptionRequired</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of apps; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.appName}}</td>
+                        <td>{{t.categoryType}}</td>
+                        <td>{{t.downloadsMillion}}</td>
+                        <td>{{t.developerCompany}}</td>
+                        <td>{{t.subscriptionRequired}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+                        
+<table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>continentLabel</td>
+                    <td>surfaceAreaMillionSqKm</td>
+                    <td>countriesCount</td>
+                    <td>populationBillion</td>
+                    <th>largestCountry</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of continents; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.continentLabel}}</td>
+                        <td>{{t.surfaceAreaMillionSqKm}}</td>
+                        <td>{{t.countriesCount}}</td>
+                        <td>{{t.populationBillion}}</td>
+                        <td>{{t.largestCountry}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>oceanTitle</td>
+                    <td>avgDepthMeters</td>
+                    <td>surfaceAreaMillionSqKm</td>
+                    <td>borderingContinents</td>
+                    <th>salinityPpt</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of oceans; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.oceanTitle}}</td>
+                        <td>{{t.avgDepthMeters}}</td>
+                        <td>{{t.surfaceAreaMillionSqKm}}</td>
+                        <td>{{t.borderingContinents}}</td>
+                        <td>{{t.salinityPpt}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>gadgetLabel</td>
+                    <td>featuresCount</td>
+                    <td>batteryLifeHours</td>
+                    <td>connectivityType</td>
+                    <th>weightGrams</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of gadgets; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.gadgetLabel}}</td>
+                        <td>{{t.featuresCount}}</td>
+                        <td>{{t.batteryLifeHours}}</td>
+                        <td>{{t.connectivityType}}</td>
+                        <td>{{t.weightGrams}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>landmarkLabel</td>
+                    <td>heightMeters</td>
+                    <td>visitorCountYearMillion</td>
+                    <td>countryLocation</td>
+                    <th>constructionYear</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of landmarks; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.landmarkLabel}}</td>
+                        <td>{{t.heightMeters}}</td>
+                        <td>{{t.visitorCountYearMillion}}</td>
+                        <td>{{t.countryLocation}}</td>
+                        <td>{{t.constructionYear}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>vehicleType</td>
+                    <td>maxSpeedKph</td>
+                    <td>fuelCapacityLiters</td>
+                    <td>wheelCount</td>
+                    <th>manufacturerLocation</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of vehiclesModels; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.vehicleType}}</td>
+                        <td>{{t.maxSpeedKph}}</td>
+                        <td>{{t.fuelCapacityLiters}}</td>
+                        <td>{{t.wheelCount}}</td>
+                        <td>{{t.manufacturerLocation}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>professionName</td>
+                    <td>avgSalaryUSD</td>
+                    <td>yearsOfStudy</td>
+                    <td>riskLevel</td>
+                    <th>workEnvironment</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of professions; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.professionName}}</td>
+                        <td>{{t.avgSalaryUSD}}</td>
+                        <td>{{t.yearsOfStudy}}</td>
+                        <td>{{t.riskLevel}}</td>
+                        <td>{{t.workEnvironment}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+
+
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>beverageTitle</td>
+                    <td>caffeineMg</td>
+                    <td>servingSizeMl</td>
+                    <td>servedHot</td>
+                    <th>sugarContentG</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of beveragesMenu; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.beverageTitle}}</td>
+                        <td>{{t.caffeineMg}}</td>
+                        <td>{{t.servingSizeMl}}</td>
+                        <td>{{t.servedHot}}</td>
+                        <td>{{t.sugarContentG}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>flowerName</td>
+                    <td>petalCount</td>
+                    <td>fragranceLevel</td>
+                    <td>bloomingSeason</td>
+                    <th>stemLengthCm</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of flowers; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.flowerName}}</td>
+                        <td>{{t.petalCount}}</td>
+                        <td>{{t.fragranceLevel}}</td>
+                        <td>{{t.bloomingSeason}}</td>
+                        <td>{{t.stemLengthCm}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+             <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>hotelLabel</td>
+                    <td>stars</td>
+                    <td>totalRooms</td>
+                    <td>poolAvailable</td>
+                    <th>cityLoc</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of hotels; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.hotelLabel}}</td>
+                        <td>{{t.stars}}</td>
+                        <td>{{t.totalRooms}}</td>
+                        <td>{{t.poolAvailable}}</td>
+                        <td>{{t.cityLoc}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+             <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>islandLabel</td>
+                    <td>areaSqKm</td>
+                    <td>countryAdmin</td>
+                    <td>inhabited</td>
+                    <th>climateType</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of islands; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.islandLabel}}</td>
+                        <td>{{t.areaSqKm}}</td>
+                        <td>{{t.countryAdmin}}</td>
+                        <td>{{t.inhabited}}</td>
+                        <td>{{t.climateType}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+             <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>insectName</td>
+                    <td>wingspanCm</td>
+                    <td>legsCount</td>
+                    <td>lifespanDays</td>
+                    <th>canFly</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of insects; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.insectName}}</td>
+                        <td>{{t.wingspanCm}}</td>
+                        <td>{{t.legsCount}}</td>
+                        <td>{{t.lifespanDays}}</td>
+                        <td>{{t.canFly}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>festivalName</td>
+                    <td>monthObserved</td>
+                    <td>durationDays</td>
+                    <td>originCountry</td>
+                    <th>outdoorEvent</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of festivals; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.festivalName}}</td>
+                        <td>{{t.monthObserved}}</td>
+                        <td>{{t.durationDays}}</td>
+                        <td>{{t.originCountry}}</td>
+                        <td>{{t.outdoorEvent}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>spiceName</td>
+                    <td>lengthKm</td>
+                    <td>flowsThroughCountries</td>
+                    <td>avgDepthM</td>
+                    <th>deltaExists</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of rivers; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.riverLabel}}</td>
+                        <td>{{t.lengthKm}}</td>
+                        <td>{{t.flowsThroughCountries}}</td>
+                        <td>{{t.avgDepthM}}</td>
+                        <td>{{t.deltaExists}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+             
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>spiceName</td>
+                    <td>colorHue</td>
+                    <td>originRegion</td>
+                    <td>pungencyLevel</td>
+                    <th>isPowdered</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of spices; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.spiceName}}</td>
+                        <td>{{t.colorHue}}</td>
+                        <td>{{t.originRegion}}</td>
+                        <td>{{t.pungencyLevel}}</td>
+                        <td>{{t.isPowdered}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>toolName</td>
+                    <td>weightKg</td>
+                    <td>manualTool</td>
+                    <td>handleMaterial</td>
+                    <th>usageCategory</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of tools; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.toolName}}</td>
+                        <td>{{t.weightKg}}</td>
+                        <td>{{t.manualTool}}</td>
+                        <td>{{t.handleMaterial}}</td>
+                        <td>{{t.usageCategory}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>mineralLabel</td>
+                    <td>hardnessMoh</td>
+                    <td>crystalSystem</td>
+                    <td>isMetallic</td>
+                    <th>marketPriceUSDkg</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of minerals; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.mineralLabel}}</td>
+                        <td>{{t.hardnessMoh}}</td>
+                        <td>{{t.crystalSystem}}</td>
+                        <td>{{t.isMetallic}}</td>
+                        <td>{{t.marketPriceUSDkg}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>metroLabel</td>
+                    <td>trackLengthKm</td>
+                    <td>totalStations</td>
+                    <td>dailyRidershipMillion</td>
+                    <th>operatingSince</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of citiesMetro; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.metroLabel}}</td>
+                        <td>{{t.trackLengthKm}}</td>
+                        <td>{{t.totalStations}}</td>
+                        <td>{{t.dailyRidershipMillion}}</td>
+                        <td>{{t.operatingSince}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+
+
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>discoveryLabel</td>
+                    <td>discoveredBy</td>
+                    <td>yearMade</td>
+                    <td>fieldArea</td>
+                    <th>impactLevel</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of sciDiscoveries; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.discoveryLabel}}</td>
+                        <td>{{t.discoveredBy}}</td>
+                        <td>{{t.yearMade}}</td>
+                        <td>{{t.fieldArea}}</td>
+                        <td>{{t.impactLevel}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>parkLabel</td>
+                    <td>countryLocated</td>
+                    <td>establishedYear</td>
+                    <td>areaSqKm</td>
+                    <th>annualVisitorsMillion</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of nationalParks; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.parkLabel}}</td>
+                        <td>{{t.countryLocated}}</td>
+                        <td>{{t.establishedYear}}</td>
+                        <td>{{t.areaSqKm}}</td>
+                        <td>{{t.annualVisitorsMillion}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+              
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>paintingTitle</td>
+                    <td>artistName</td>
+                    <td>yearCreated</td>
+                    <td>styleType</td>
+                    <th>currentLocation</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of artPaintings; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.paintingTitle}}</td>
+                        <td>{{t.artistName}}</td>
+                        <td>{{t.yearCreated}}</td>
+                        <td>{{t.styleType}}</td>
+                        <td>{{t.currentLocation}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+             
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>battleName</td>
+                    <td>battleYear</td>
+                    <td>mainCombatants</td>
+                    <td>outcome</td>
+                    <th>casualtiesApprox</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of historicalBattles; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.battleName}}</td>
+                        <td>{{t.battleYear}}</td>
+                        <td>{{t.mainCombatants}}</td>
+                        <td>{{t.outcome}}</td>
+                        <td>{{t.casualtiesApprox}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+
+
+            
+                <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>awardTitle</td>
+                    <td>categoryGiven</td>
+                    <td>established</td>
+                    <td>awardCountry</td>
+                    <th>frequencyYears</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of awards; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.awardTitle}}</td>
+                        <td>{{t.categoryGiven}}</td>
+                        <td>{{t.established}}</td>
+                        <td>{{t.awardCountry}}</td>
+                        <td>{{t.frequencyYears}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+<table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>bridgeLabel</td>
+                    <td>lengthMeters</td>
+                    <td>countryLocated</td>
+                    <td>builtYear</td>
+                    <th>materialMain</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of bridges; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.bridgeLabel}}</td>
+                        <td>{{t.lengthMeters}}</td>
+                        <td>{{t.countryLocated}}</td>
+                        <td>{{t.builtYear}}</td>
+                        <td>{{t.materialMain}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+
+
+
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>telescopeName</td>
+                    <td>launchYear</td>
+                    <td>primaryMirrorM</td>
+                    <td>operatorAgency</td>
+                    <th>missionStatus</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of spaceTelescopes; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.telescopeName}}</td>
+                        <td>{{t.launchYear}}</td>
+                        <td>{{t.primaryMirrorM}}</td>
+                        <td>{{t.operatorAgency}}</td>
+                        <td>{{t.missionStatus}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>brandLabel</td>
+                    <td>foundedYear</td>
+                    <td>originCountry</td>
+                    <td>productType</td>
+                    <th>annualRevenueBillionUSD</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of fashionBrands; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.brandLabel}}</td>
+                        <td>{{t.foundedYear}}</td>
+                        <td>{{t.originCountry}}</td>
+                        <td>{{t.productType}}</td>
+                        <td>{{t.annualRevenueBillionUSD}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>instrumentName</td>
+                    <td>categoryFamily</td>
+                    <td>rangeOctaves</td>
+                    <td>madeOf</td>
+                    <th>originCentury</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of musicalInstrumentsPro; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.instrumentName}}</td>
+                        <td>{{t.categoryFamily}}</td>
+                        <td>{{t.rangeOctaves}}</td>
+                        <td>{{t.madeOf}}</td>
+                        <td>{{t.originCentury}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+
+            
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>browserName</td>
+                    <td>developerOrg</td>
+                    <td>firstReleaseYear</td>
+                    <td>engineUsed</td>
+                    <th>platformSupport</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of webBrowsers; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.browserName}}</td>
+                        <td>{{t.developerOrg}}</td>
+                        <td>{{t.firstReleaseYear}}</td>
+                        <td>{{t.engineUsed}}</td>
+                        <td>{{t.platformSupport}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>airlineName</td>
+                    <td>foundedYear</td>
+                    <td>hubAirport</td>
+                    <td>fleetSize</td>
+                    <th>allianceMember</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of airlines; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.airlineName}}</td>
+                        <td>{{t.foundedYear}}</td>
+                        <td>{{t.hubAirport}}</td>
+                        <td>{{t.fleetSize}}</td>
+                        <td>{{t.allianceMember}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            
+            <table class="table table-bordered">
+
+                <thead>
+                    <th>sr</th>
+                    <td>volcanoLabel</td>
+                    <td>heightMeters</td>
+                    <td>lastEruptionYear</td>
+                    <td>locationIsland</td>
+                    <th>volcanoType</th>
+                    <td>edit</td>
+                    <td>remove</td>
+                    
+
+                </thead>
+                <tbody>
+                    <tr *ngFor="let t of volcanoes; let i=index">
+                        <td>{{i+1}}</td>
+                        <td>{{t.volcanoLabel}}</td>
+                        <td>{{t.heightMeters}}</td>
+                        <td>{{t.lastEruptionYear}}</td>
+                        <td>{{t.locationIsland}}</td>
+                        <td>{{t.volcanoType}}</td>
+                        <td><button class="btn btn-primary">edit</button></td>
+                            <td><button class="btn btn-danger">remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
